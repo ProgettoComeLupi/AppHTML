@@ -1,0 +1,2199 @@
+{
+ "titolo": "Come lupi",
+ "autore": "Luciano Maiorano",
+ "edizione": "originale impaginata",
+ "versione_dati": "2026-11-30",
+ "pagine_totali": 286,
+ "copertina": "pagine/p001.webp",
+ "pdf": {
+  "file": "come-lupi.pdf",
+  "bytes": 1718872,
+  "sha256": "d0c7ca1baaedadefa43163b302d577aa4a6f7c98447e82373cb5c6c698bf889d"
+ },
+ "capitoli": [
+  {
+   "title": "Presentazione",
+   "start": 7,
+   "end": 10
+  },
+  {
+   "title": "Prologo",
+   "start": 11,
+   "end": 14
+  },
+  {
+   "title": "Prima di proseguire…",
+   "start": 15,
+   "end": 18
+  },
+  {
+   "title": "Basta non farla cadere",
+   "start": 19,
+   "end": 24
+  },
+  {
+   "title": "Un’eccezione",
+   "start": 25,
+   "end": 30
+  },
+  {
+   "title": "Radiosa",
+   "start": 31,
+   "end": 34
+  },
+  {
+   "title": "Questo momento è solo nostro",
+   "start": 35,
+   "end": 40
+  },
+  {
+   "title": "Il cappotto bello",
+   "start": 41,
+   "end": 46
+  },
+  {
+   "title": "Trattenere il fiato",
+   "start": 47,
+   "end": 54
+  },
+  {
+   "title": "Non mi piace quando sparisci",
+   "start": 55,
+   "end": 60
+  },
+  {
+   "title": "Non sparisco",
+   "start": 61,
+   "end": 68
+  },
+  {
+   "title": "Dimmi come fanno i lupi",
+   "start": 69,
+   "end": 74
+  },
+  {
+   "title": "Il peso delle parole",
+   "start": 75,
+   "end": 82
+  },
+  {
+   "title": "Gelato alla nocciola (con panna)",
+   "start": 83,
+   "end": 92
+  },
+  {
+   "title": "19 settembre",
+   "start": 93,
+   "end": 100
+  },
+  {
+   "title": "Una sorpresa",
+   "start": 101,
+   "end": 108
+  },
+  {
+   "title": "Tra due ore",
+   "start": 109,
+   "end": 114
+  },
+  {
+   "title": "Collo alto",
+   "start": 115,
+   "end": 120
+  },
+  {
+   "title": "Non si tocca",
+   "start": 121,
+   "end": 128
+  },
+  {
+   "title": "Crisi di panico",
+   "start": 129,
+   "end": 136
+  },
+  {
+   "title": "Non è niente",
+   "start": 137,
+   "end": 142
+  },
+  {
+   "title": "Aldo Martelli",
+   "start": 143,
+   "end": 148
+  },
+  {
+   "title": "Manuela",
+   "start": 149,
+   "end": 155
+  },
+  {
+   "title": "Il silenzio giusto",
+   "start": 156,
+   "end": 163
+  },
+  {
+   "title": "Pronto soccorso",
+   "start": 164,
+   "end": 171
+  },
+  {
+   "title": "Sabrina",
+   "start": 172,
+   "end": 179
+  },
+  {
+   "title": "Il biglietto",
+   "start": 180,
+   "end": 185
+  },
+  {
+   "title": "Sedile passeggero",
+   "start": 186,
+   "end": 191
+  },
+  {
+   "title": "La tempesta",
+   "start": 192,
+   "end": 198
+  },
+  {
+   "title": "Una seconda opportunità",
+   "start": 199,
+   "end": 207
+  },
+  {
+   "title": "Come lupi",
+   "start": 208,
+   "end": 215
+  },
+  {
+   "title": "Al sicuro",
+   "start": 216,
+   "end": 221
+  },
+  {
+   "title": "Cena aziendale",
+   "start": 222,
+   "end": 227
+  },
+  {
+   "title": "Centro antiviolenza",
+   "start": 228,
+   "end": 235
+  },
+  {
+   "title": "Tenere lontano i lupi",
+   "start": 236,
+   "end": 239
+  },
+  {
+   "title": "Glossario della violenza",
+   "start": 240,
+   "end": 286
+  }
+ ],
+ "pagine": [
+  {
+   "n": 1,
+   "file": "pagine/p001.webp",
+   "w": 494,
+   "h": 718,
+   "bytes": 165052
+  },
+  {
+   "n": 2,
+   "file": "pagine/p002.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 164
+  },
+  {
+   "n": 3,
+   "file": "pagine/p003.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 4358
+  },
+  {
+   "n": 4,
+   "file": "pagine/p004.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 156
+  },
+  {
+   "n": 5,
+   "file": "pagine/p005.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 10384
+  },
+  {
+   "n": 6,
+   "file": "pagine/p006.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 176
+  },
+  {
+   "n": 7,
+   "file": "pagine/p007.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25860
+  },
+  {
+   "n": 8,
+   "file": "pagine/p008.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30214
+  },
+  {
+   "n": 9,
+   "file": "pagine/p009.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 13864
+  },
+  {
+   "n": 10,
+   "file": "pagine/p010.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 180
+  },
+  {
+   "n": 11,
+   "file": "pagine/p011.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27884
+  },
+  {
+   "n": 12,
+   "file": "pagine/p012.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25948
+  },
+  {
+   "n": 13,
+   "file": "pagine/p013.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22554
+  },
+  {
+   "n": 14,
+   "file": "pagine/p014.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 11396
+  },
+  {
+   "n": 15,
+   "file": "pagine/p015.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 32038
+  },
+  {
+   "n": 16,
+   "file": "pagine/p016.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27274
+  },
+  {
+   "n": 17,
+   "file": "pagine/p017.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 1030
+  },
+  {
+   "n": 18,
+   "file": "pagine/p018.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 174
+  },
+  {
+   "n": 19,
+   "file": "pagine/p019.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23532
+  },
+  {
+   "n": 20,
+   "file": "pagine/p020.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25282
+  },
+  {
+   "n": 21,
+   "file": "pagine/p021.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21802
+  },
+  {
+   "n": 22,
+   "file": "pagine/p022.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23088
+  },
+  {
+   "n": 23,
+   "file": "pagine/p023.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21840
+  },
+  {
+   "n": 24,
+   "file": "pagine/p024.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 184
+  },
+  {
+   "n": 25,
+   "file": "pagine/p025.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21380
+  },
+  {
+   "n": 26,
+   "file": "pagine/p026.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24132
+  },
+  {
+   "n": 27,
+   "file": "pagine/p027.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21090
+  },
+  {
+   "n": 28,
+   "file": "pagine/p028.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25866
+  },
+  {
+   "n": 29,
+   "file": "pagine/p029.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26304
+  },
+  {
+   "n": 30,
+   "file": "pagine/p030.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9848
+  },
+  {
+   "n": 31,
+   "file": "pagine/p031.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24050
+  },
+  {
+   "n": 32,
+   "file": "pagine/p032.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23418
+  },
+  {
+   "n": 33,
+   "file": "pagine/p033.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25276
+  },
+  {
+   "n": 34,
+   "file": "pagine/p034.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 7426
+  },
+  {
+   "n": 35,
+   "file": "pagine/p035.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26260
+  },
+  {
+   "n": 36,
+   "file": "pagine/p036.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27788
+  },
+  {
+   "n": 37,
+   "file": "pagine/p037.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25138
+  },
+  {
+   "n": 38,
+   "file": "pagine/p038.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30320
+  },
+  {
+   "n": 39,
+   "file": "pagine/p039.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 15396
+  },
+  {
+   "n": 40,
+   "file": "pagine/p040.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 176
+  },
+  {
+   "n": 41,
+   "file": "pagine/p041.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23284
+  },
+  {
+   "n": 42,
+   "file": "pagine/p042.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24170
+  },
+  {
+   "n": 43,
+   "file": "pagine/p043.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 16932
+  },
+  {
+   "n": 44,
+   "file": "pagine/p044.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27986
+  },
+  {
+   "n": 45,
+   "file": "pagine/p045.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 12982
+  },
+  {
+   "n": 46,
+   "file": "pagine/p046.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 180
+  },
+  {
+   "n": 47,
+   "file": "pagine/p047.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23060
+  },
+  {
+   "n": 48,
+   "file": "pagine/p048.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21364
+  },
+  {
+   "n": 49,
+   "file": "pagine/p049.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21758
+  },
+  {
+   "n": 50,
+   "file": "pagine/p050.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22176
+  },
+  {
+   "n": 51,
+   "file": "pagine/p051.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21950
+  },
+  {
+   "n": 52,
+   "file": "pagine/p052.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25312
+  },
+  {
+   "n": 53,
+   "file": "pagine/p053.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29888
+  },
+  {
+   "n": 54,
+   "file": "pagine/p054.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 3224
+  },
+  {
+   "n": 55,
+   "file": "pagine/p055.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21978
+  },
+  {
+   "n": 56,
+   "file": "pagine/p056.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19120
+  },
+  {
+   "n": 57,
+   "file": "pagine/p057.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21950
+  },
+  {
+   "n": 58,
+   "file": "pagine/p058.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25690
+  },
+  {
+   "n": 59,
+   "file": "pagine/p059.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26604
+  },
+  {
+   "n": 60,
+   "file": "pagine/p060.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9308
+  },
+  {
+   "n": 61,
+   "file": "pagine/p061.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23962
+  },
+  {
+   "n": 62,
+   "file": "pagine/p062.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24948
+  },
+  {
+   "n": 63,
+   "file": "pagine/p063.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23962
+  },
+  {
+   "n": 64,
+   "file": "pagine/p064.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22510
+  },
+  {
+   "n": 65,
+   "file": "pagine/p065.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22540
+  },
+  {
+   "n": 66,
+   "file": "pagine/p066.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 16260
+  },
+  {
+   "n": 67,
+   "file": "pagine/p067.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 31610
+  },
+  {
+   "n": 68,
+   "file": "pagine/p068.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 17448
+  },
+  {
+   "n": 69,
+   "file": "pagine/p069.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26198
+  },
+  {
+   "n": 70,
+   "file": "pagine/p070.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25988
+  },
+  {
+   "n": 71,
+   "file": "pagine/p071.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26978
+  },
+  {
+   "n": 72,
+   "file": "pagine/p072.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24218
+  },
+  {
+   "n": 73,
+   "file": "pagine/p073.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30606
+  },
+  {
+   "n": 74,
+   "file": "pagine/p074.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20704
+  },
+  {
+   "n": 75,
+   "file": "pagine/p075.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24534
+  },
+  {
+   "n": 76,
+   "file": "pagine/p076.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24074
+  },
+  {
+   "n": 77,
+   "file": "pagine/p077.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25364
+  },
+  {
+   "n": 78,
+   "file": "pagine/p078.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26570
+  },
+  {
+   "n": 79,
+   "file": "pagine/p079.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22274
+  },
+  {
+   "n": 80,
+   "file": "pagine/p080.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 31532
+  },
+  {
+   "n": 81,
+   "file": "pagine/p081.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 7592
+  },
+  {
+   "n": 82,
+   "file": "pagine/p082.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 196
+  },
+  {
+   "n": 83,
+   "file": "pagine/p083.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25334
+  },
+  {
+   "n": 84,
+   "file": "pagine/p084.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23902
+  },
+  {
+   "n": 85,
+   "file": "pagine/p085.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24696
+  },
+  {
+   "n": 86,
+   "file": "pagine/p086.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25374
+  },
+  {
+   "n": 87,
+   "file": "pagine/p087.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26032
+  },
+  {
+   "n": 88,
+   "file": "pagine/p088.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19182
+  },
+  {
+   "n": 89,
+   "file": "pagine/p089.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 31984
+  },
+  {
+   "n": 90,
+   "file": "pagine/p090.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 32612
+  },
+  {
+   "n": 91,
+   "file": "pagine/p091.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 7764
+  },
+  {
+   "n": 92,
+   "file": "pagine/p092.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 196
+  },
+  {
+   "n": 93,
+   "file": "pagine/p093.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27928
+  },
+  {
+   "n": 94,
+   "file": "pagine/p094.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25452
+  },
+  {
+   "n": 95,
+   "file": "pagine/p095.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26174
+  },
+  {
+   "n": 96,
+   "file": "pagine/p096.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26636
+  },
+  {
+   "n": 97,
+   "file": "pagine/p097.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27002
+  },
+  {
+   "n": 98,
+   "file": "pagine/p098.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29504
+  },
+  {
+   "n": 99,
+   "file": "pagine/p099.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 5258
+  },
+  {
+   "n": 100,
+   "file": "pagine/p100.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 196
+  },
+  {
+   "n": 101,
+   "file": "pagine/p101.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25780
+  },
+  {
+   "n": 102,
+   "file": "pagine/p102.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24118
+  },
+  {
+   "n": 103,
+   "file": "pagine/p103.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24190
+  },
+  {
+   "n": 104,
+   "file": "pagine/p104.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27022
+  },
+  {
+   "n": 105,
+   "file": "pagine/p105.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25644
+  },
+  {
+   "n": 106,
+   "file": "pagine/p106.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 32360
+  },
+  {
+   "n": 107,
+   "file": "pagine/p107.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30072
+  },
+  {
+   "n": 108,
+   "file": "pagine/p108.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 7278
+  },
+  {
+   "n": 109,
+   "file": "pagine/p109.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24892
+  },
+  {
+   "n": 110,
+   "file": "pagine/p110.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23536
+  },
+  {
+   "n": 111,
+   "file": "pagine/p111.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22506
+  },
+  {
+   "n": 112,
+   "file": "pagine/p112.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26714
+  },
+  {
+   "n": 113,
+   "file": "pagine/p113.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21914
+  },
+  {
+   "n": 114,
+   "file": "pagine/p114.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 178
+  },
+  {
+   "n": 115,
+   "file": "pagine/p115.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25218
+  },
+  {
+   "n": 116,
+   "file": "pagine/p116.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24006
+  },
+  {
+   "n": 117,
+   "file": "pagine/p117.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23140
+  },
+  {
+   "n": 118,
+   "file": "pagine/p118.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22718
+  },
+  {
+   "n": 119,
+   "file": "pagine/p119.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25840
+  },
+  {
+   "n": 120,
+   "file": "pagine/p120.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22812
+  },
+  {
+   "n": 121,
+   "file": "pagine/p121.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27056
+  },
+  {
+   "n": 122,
+   "file": "pagine/p122.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24476
+  },
+  {
+   "n": 123,
+   "file": "pagine/p123.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24746
+  },
+  {
+   "n": 124,
+   "file": "pagine/p124.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24378
+  },
+  {
+   "n": 125,
+   "file": "pagine/p125.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23430
+  },
+  {
+   "n": 126,
+   "file": "pagine/p126.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27958
+  },
+  {
+   "n": 127,
+   "file": "pagine/p127.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 2662
+  },
+  {
+   "n": 128,
+   "file": "pagine/p128.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 206
+  },
+  {
+   "n": 129,
+   "file": "pagine/p129.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 31160
+  },
+  {
+   "n": 130,
+   "file": "pagine/p130.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23772
+  },
+  {
+   "n": 131,
+   "file": "pagine/p131.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25724
+  },
+  {
+   "n": 132,
+   "file": "pagine/p132.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24942
+  },
+  {
+   "n": 133,
+   "file": "pagine/p133.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25234
+  },
+  {
+   "n": 134,
+   "file": "pagine/p134.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24198
+  },
+  {
+   "n": 135,
+   "file": "pagine/p135.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29810
+  },
+  {
+   "n": 136,
+   "file": "pagine/p136.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 202
+  },
+  {
+   "n": 137,
+   "file": "pagine/p137.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24108
+  },
+  {
+   "n": 138,
+   "file": "pagine/p138.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26206
+  },
+  {
+   "n": 139,
+   "file": "pagine/p139.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24228
+  },
+  {
+   "n": 140,
+   "file": "pagine/p140.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24674
+  },
+  {
+   "n": 141,
+   "file": "pagine/p141.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23506
+  },
+  {
+   "n": 142,
+   "file": "pagine/p142.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 200
+  },
+  {
+   "n": 143,
+   "file": "pagine/p143.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24888
+  },
+  {
+   "n": 144,
+   "file": "pagine/p144.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24670
+  },
+  {
+   "n": 145,
+   "file": "pagine/p145.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24408
+  },
+  {
+   "n": 146,
+   "file": "pagine/p146.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22780
+  },
+  {
+   "n": 147,
+   "file": "pagine/p147.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26480
+  },
+  {
+   "n": 148,
+   "file": "pagine/p148.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 1374
+  },
+  {
+   "n": 149,
+   "file": "pagine/p149.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26746
+  },
+  {
+   "n": 150,
+   "file": "pagine/p150.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23582
+  },
+  {
+   "n": 151,
+   "file": "pagine/p151.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22266
+  },
+  {
+   "n": 152,
+   "file": "pagine/p152.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22138
+  },
+  {
+   "n": 153,
+   "file": "pagine/p153.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23372
+  },
+  {
+   "n": 154,
+   "file": "pagine/p154.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24928
+  },
+  {
+   "n": 155,
+   "file": "pagine/p155.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29112
+  },
+  {
+   "n": 156,
+   "file": "pagine/p156.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26542
+  },
+  {
+   "n": 157,
+   "file": "pagine/p157.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23340
+  },
+  {
+   "n": 158,
+   "file": "pagine/p158.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25420
+  },
+  {
+   "n": 159,
+   "file": "pagine/p159.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23046
+  },
+  {
+   "n": 160,
+   "file": "pagine/p160.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 18666
+  },
+  {
+   "n": 161,
+   "file": "pagine/p161.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22724
+  },
+  {
+   "n": 162,
+   "file": "pagine/p162.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 33048
+  },
+  {
+   "n": 163,
+   "file": "pagine/p163.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9576
+  },
+  {
+   "n": 164,
+   "file": "pagine/p164.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29064
+  },
+  {
+   "n": 165,
+   "file": "pagine/p165.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23396
+  },
+  {
+   "n": 166,
+   "file": "pagine/p166.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23022
+  },
+  {
+   "n": 167,
+   "file": "pagine/p167.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22104
+  },
+  {
+   "n": 168,
+   "file": "pagine/p168.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22598
+  },
+  {
+   "n": 169,
+   "file": "pagine/p169.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21842
+  },
+  {
+   "n": 170,
+   "file": "pagine/p170.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29374
+  },
+  {
+   "n": 171,
+   "file": "pagine/p171.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9080
+  },
+  {
+   "n": 172,
+   "file": "pagine/p172.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25750
+  },
+  {
+   "n": 173,
+   "file": "pagine/p173.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25372
+  },
+  {
+   "n": 174,
+   "file": "pagine/p174.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21402
+  },
+  {
+   "n": 175,
+   "file": "pagine/p175.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22468
+  },
+  {
+   "n": 176,
+   "file": "pagine/p176.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22120
+  },
+  {
+   "n": 177,
+   "file": "pagine/p177.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 29562
+  },
+  {
+   "n": 178,
+   "file": "pagine/p178.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9296
+  },
+  {
+   "n": 179,
+   "file": "pagine/p179.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 196
+  },
+  {
+   "n": 180,
+   "file": "pagine/p180.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24454
+  },
+  {
+   "n": 181,
+   "file": "pagine/p181.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20788
+  },
+  {
+   "n": 182,
+   "file": "pagine/p182.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22794
+  },
+  {
+   "n": 183,
+   "file": "pagine/p183.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21380
+  },
+  {
+   "n": 184,
+   "file": "pagine/p184.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27248
+  },
+  {
+   "n": 185,
+   "file": "pagine/p185.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 12106
+  },
+  {
+   "n": 186,
+   "file": "pagine/p186.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24108
+  },
+  {
+   "n": 187,
+   "file": "pagine/p187.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26036
+  },
+  {
+   "n": 188,
+   "file": "pagine/p188.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23710
+  },
+  {
+   "n": 189,
+   "file": "pagine/p189.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22934
+  },
+  {
+   "n": 190,
+   "file": "pagine/p190.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 9736
+  },
+  {
+   "n": 191,
+   "file": "pagine/p191.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 182
+  },
+  {
+   "n": 192,
+   "file": "pagine/p192.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20498
+  },
+  {
+   "n": 193,
+   "file": "pagine/p193.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20350
+  },
+  {
+   "n": 194,
+   "file": "pagine/p194.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 18810
+  },
+  {
+   "n": 195,
+   "file": "pagine/p195.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22292
+  },
+  {
+   "n": 196,
+   "file": "pagine/p196.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25018
+  },
+  {
+   "n": 197,
+   "file": "pagine/p197.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19052
+  },
+  {
+   "n": 198,
+   "file": "pagine/p198.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 8684
+  },
+  {
+   "n": 199,
+   "file": "pagine/p199.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22762
+  },
+  {
+   "n": 200,
+   "file": "pagine/p200.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22770
+  },
+  {
+   "n": 201,
+   "file": "pagine/p201.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22612
+  },
+  {
+   "n": 202,
+   "file": "pagine/p202.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24160
+  },
+  {
+   "n": 203,
+   "file": "pagine/p203.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22354
+  },
+  {
+   "n": 204,
+   "file": "pagine/p204.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 18946
+  },
+  {
+   "n": 205,
+   "file": "pagine/p205.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 28938
+  },
+  {
+   "n": 206,
+   "file": "pagine/p206.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 27312
+  },
+  {
+   "n": 207,
+   "file": "pagine/p207.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 6858
+  },
+  {
+   "n": 208,
+   "file": "pagine/p208.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26068
+  },
+  {
+   "n": 209,
+   "file": "pagine/p209.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24634
+  },
+  {
+   "n": 210,
+   "file": "pagine/p210.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21572
+  },
+  {
+   "n": 211,
+   "file": "pagine/p211.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22644
+  },
+  {
+   "n": 212,
+   "file": "pagine/p212.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24924
+  },
+  {
+   "n": 213,
+   "file": "pagine/p213.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26290
+  },
+  {
+   "n": 214,
+   "file": "pagine/p214.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 14062
+  },
+  {
+   "n": 215,
+   "file": "pagine/p215.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 216
+  },
+  {
+   "n": 216,
+   "file": "pagine/p216.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24738
+  },
+  {
+   "n": 217,
+   "file": "pagine/p217.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 28088
+  },
+  {
+   "n": 218,
+   "file": "pagine/p218.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25322
+  },
+  {
+   "n": 219,
+   "file": "pagine/p219.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 25080
+  },
+  {
+   "n": 220,
+   "file": "pagine/p220.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22814
+  },
+  {
+   "n": 221,
+   "file": "pagine/p221.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 10402
+  },
+  {
+   "n": 222,
+   "file": "pagine/p222.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22298
+  },
+  {
+   "n": 223,
+   "file": "pagine/p223.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26314
+  },
+  {
+   "n": 224,
+   "file": "pagine/p224.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21964
+  },
+  {
+   "n": 225,
+   "file": "pagine/p225.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19682
+  },
+  {
+   "n": 226,
+   "file": "pagine/p226.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 7080
+  },
+  {
+   "n": 227,
+   "file": "pagine/p227.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 200
+  },
+  {
+   "n": 228,
+   "file": "pagine/p228.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20950
+  },
+  {
+   "n": 229,
+   "file": "pagine/p229.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20302
+  },
+  {
+   "n": 230,
+   "file": "pagine/p230.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20174
+  },
+  {
+   "n": 231,
+   "file": "pagine/p231.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 17386
+  },
+  {
+   "n": 232,
+   "file": "pagine/p232.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20694
+  },
+  {
+   "n": 233,
+   "file": "pagine/p233.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20534
+  },
+  {
+   "n": 234,
+   "file": "pagine/p234.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 8060
+  },
+  {
+   "n": 235,
+   "file": "pagine/p235.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 204
+  },
+  {
+   "n": 236,
+   "file": "pagine/p236.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24814
+  },
+  {
+   "n": 237,
+   "file": "pagine/p237.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 26732
+  },
+  {
+   "n": 238,
+   "file": "pagine/p238.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24314
+  },
+  {
+   "n": 239,
+   "file": "pagine/p239.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 16756
+  },
+  {
+   "n": 240,
+   "file": "pagine/p240.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30018
+  },
+  {
+   "n": 241,
+   "file": "pagine/p241.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 30556
+  },
+  {
+   "n": 242,
+   "file": "pagine/p242.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 6298
+  },
+  {
+   "n": 243,
+   "file": "pagine/p243.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 216
+  },
+  {
+   "n": 244,
+   "file": "pagine/p244.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19062
+  },
+  {
+   "n": 245,
+   "file": "pagine/p245.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23316
+  },
+  {
+   "n": 246,
+   "file": "pagine/p246.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22598
+  },
+  {
+   "n": 247,
+   "file": "pagine/p247.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 24384
+  },
+  {
+   "n": 248,
+   "file": "pagine/p248.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23430
+  },
+  {
+   "n": 249,
+   "file": "pagine/p249.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19396
+  },
+  {
+   "n": 250,
+   "file": "pagine/p250.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23388
+  },
+  {
+   "n": 251,
+   "file": "pagine/p251.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20450
+  },
+  {
+   "n": 252,
+   "file": "pagine/p252.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20014
+  },
+  {
+   "n": 253,
+   "file": "pagine/p253.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21074
+  },
+  {
+   "n": 254,
+   "file": "pagine/p254.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20430
+  },
+  {
+   "n": 255,
+   "file": "pagine/p255.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 17676
+  },
+  {
+   "n": 256,
+   "file": "pagine/p256.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22334
+  },
+  {
+   "n": 257,
+   "file": "pagine/p257.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20284
+  },
+  {
+   "n": 258,
+   "file": "pagine/p258.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22954
+  },
+  {
+   "n": 259,
+   "file": "pagine/p259.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20188
+  },
+  {
+   "n": 260,
+   "file": "pagine/p260.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22220
+  },
+  {
+   "n": 261,
+   "file": "pagine/p261.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 19660
+  },
+  {
+   "n": 262,
+   "file": "pagine/p262.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20456
+  },
+  {
+   "n": 263,
+   "file": "pagine/p263.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22160
+  },
+  {
+   "n": 264,
+   "file": "pagine/p264.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21634
+  },
+  {
+   "n": 265,
+   "file": "pagine/p265.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22370
+  },
+  {
+   "n": 266,
+   "file": "pagine/p266.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23334
+  },
+  {
+   "n": 267,
+   "file": "pagine/p267.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21140
+  },
+  {
+   "n": 268,
+   "file": "pagine/p268.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22472
+  },
+  {
+   "n": 269,
+   "file": "pagine/p269.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22588
+  },
+  {
+   "n": 270,
+   "file": "pagine/p270.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20900
+  },
+  {
+   "n": 271,
+   "file": "pagine/p271.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20846
+  },
+  {
+   "n": 272,
+   "file": "pagine/p272.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20474
+  },
+  {
+   "n": 273,
+   "file": "pagine/p273.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23592
+  },
+  {
+   "n": 274,
+   "file": "pagine/p274.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20536
+  },
+  {
+   "n": 275,
+   "file": "pagine/p275.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 21718
+  },
+  {
+   "n": 276,
+   "file": "pagine/p276.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 18868
+  },
+  {
+   "n": 277,
+   "file": "pagine/p277.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22074
+  },
+  {
+   "n": 278,
+   "file": "pagine/p278.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 23384
+  },
+  {
+   "n": 279,
+   "file": "pagine/p279.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 20112
+  },
+  {
+   "n": 280,
+   "file": "pagine/p280.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 16702
+  },
+  {
+   "n": 281,
+   "file": "pagine/p281.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 212
+  },
+  {
+   "n": 282,
+   "file": "pagine/p282.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 18976
+  },
+  {
+   "n": 283,
+   "file": "pagine/p283.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 16020
+  },
+  {
+   "n": 284,
+   "file": "pagine/p284.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 22516
+  },
+  {
+   "n": 285,
+   "file": "pagine/p285.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 212
+  },
+  {
+   "n": 286,
+   "file": "pagine/p286.webp",
+   "w": 670,
+   "h": 1005,
+   "bytes": 1634
+  }
+ ]
+}

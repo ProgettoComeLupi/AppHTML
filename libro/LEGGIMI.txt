@@ -1,0 +1,20 @@
+COME LUPI – Edizione originale per la versione online dell'app
+================================================================
+
+Contenuto della cartella «libro»
+- pagine/p001.webp … p286.webp  Le 286 pagine dell'edizione impaginata (p001 è la copertina a colori).
+- come-lupi.pdf                  Il PDF originale del libro.
+- manifest.json                  Elenco di pagine (dimensioni e peso), capitoli con pagina iniziale e finale,
+                                 peso e impronta SHA-256 del PDF. L'app lo legge per sapere che cosa può scaricare.
+
+Dove metterla
+Carica la cartella «libro» così com'è nella radice del deposito GitHub del sito, accanto a index.html
+e manual.html. Gli indirizzi diventeranno, per esempio:
+  https://www.comelupi.it/libro/manifest.json
+  https://www.comelupi.it/libro/pagine/p045.webp
+  https://www.comelupi.it/libro/come-lupi.pdf
+
+Note
+- Le pagine sono già compresse al massimo senza perdita di qualità: non serve ricomprimerle.
+- Il nome dei file non va cambiato: l'app li cercherà con questi nomi.
+- Se un giorno aggiorni il libro, sostituisci i file e cambia «versione_dati» nel manifest.
